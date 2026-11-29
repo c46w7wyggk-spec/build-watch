@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27 21:57",
+ "updated": "2026-11-29 21:17",
  "sites": {
   "subi": {
    "observations": [
@@ -328,6 +328,12 @@
      "compared_to": "2026-11-10",
      "change_pct": 0.13,
      "alert": false
+    },
+    {
+     "date": "2026-11-28",
+     "scene": "S2C_T50PLR_20261128T025216_L2A",
+     "cloud_pct": 95.0,
+     "usable": false
     }
    ],
    "name": "Mischief Reef",
@@ -458,6 +464,12 @@
      "date": "2026-11-24",
      "scene": "S2C_49QFU_20261124_0_L2A",
      "cloud_pct": 25.2,
+     "usable": false
+    },
+    {
+     "date": "2026-11-29",
+     "scene": "S2B_T49QFU_20261129T030118_L2A",
+     "cloud_pct": 57.9,
      "usable": false
     }
    ],
@@ -661,6 +673,17 @@
      "compared_to": "2026-11-20",
      "change_pct": 0.58,
      "alert": false
+    },
+    {
+     "date": "2026-11-27",
+     "scene": "S2A_T38PKT_20261127T074621_L2A",
+     "cloud_pct": 11.2,
+     "usable": true,
+     "image": "data/djibouti/2026-11-27.jpg",
+     "diff": "data/djibouti/2026-11-27_diff.jpg",
+     "compared_to": "2026-11-25",
+     "change_pct": 8.14,
+     "alert": true
     }
    ],
    "name": "PLA Support Base Djibouti",
@@ -998,6 +1021,17 @@
      "diff": "data/jiangnan/2026-11-25_diff.jpg",
      "compared_to": "2026-11-20",
      "change_pct": 0.25,
+     "alert": false
+    },
+    {
+     "date": "2026-11-28",
+     "scene": "S2C_51RUQ_20261128_0_L2A",
+     "cloud_pct": 5.3,
+     "usable": true,
+     "image": "data/jiangnan/2026-11-28.jpg",
+     "diff": "data/jiangnan/2026-11-28_diff.jpg",
+     "compared_to": "2026-11-25",
+     "change_pct": 0.15,
      "alert": false
     }
    ],
