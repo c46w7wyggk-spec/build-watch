@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 21:17",
+ "updated": "2026-12-02 11:47",
  "sites": {
   "subi": {
    "observations": [
@@ -135,6 +135,17 @@
      "scene": "S2A_T49PHN_20261123T030248_L2A",
      "cloud_pct": 19.0,
      "usable": false
+    },
+    {
+     "date": "2026-12-01",
+     "scene": "S2C_49PHN_20261201_0_L2A",
+     "cloud_pct": 13.4,
+     "usable": true,
+     "image": "data/subi/2026-12-01.jpg",
+     "diff": "data/subi/2026-12-01_diff.jpg",
+     "compared_to": "2026-11-06",
+     "change_pct": 0.34,
+     "alert": false
     }
    ],
    "name": "Subi Reef",
@@ -333,6 +344,12 @@
      "date": "2026-11-28",
      "scene": "S2C_T50PLR_20261128T025216_L2A",
      "cloud_pct": 95.0,
+     "usable": false
+    },
+    {
+     "date": "2026-11-30",
+     "scene": "S2A_50PLS_20261130_0_L2A",
+     "cloud_pct": 19.2,
      "usable": false
     }
    ],
@@ -684,6 +701,17 @@
      "compared_to": "2026-11-25",
      "change_pct": 8.14,
      "alert": true
+    },
+    {
+     "date": "2026-11-30",
+     "scene": "S2B_T38PKT_20261130T074029_L2A",
+     "cloud_pct": 2.7,
+     "usable": true,
+     "image": "data/djibouti/2026-11-30.jpg",
+     "diff": "data/djibouti/2026-11-30_diff.jpg",
+     "compared_to": "2026-11-27",
+     "change_pct": 8.6,
+     "alert": true
     }
    ],
    "name": "PLA Support Base Djibouti",
@@ -1033,6 +1061,17 @@
      "compared_to": "2026-11-25",
      "change_pct": 0.15,
      "alert": false
+    },
+    {
+     "date": "2026-11-30",
+     "scene": "S2A_T51RUQ_20261130T024132_L2A",
+     "cloud_pct": 0.0,
+     "usable": true,
+     "image": "data/jiangnan/2026-11-30.jpg",
+     "diff": "data/jiangnan/2026-11-30_diff.jpg",
+     "compared_to": "2026-11-28",
+     "change_pct": 0.27,
+     "alert": false
     }
    ],
    "name": "Jiangnan Shipyard",
@@ -1230,6 +1269,17 @@
      "scene": "S2C_46TDM_20261127_0_L2A",
      "cloud_pct": 96.8,
      "usable": false
+    },
+    {
+     "date": "2026-12-02",
+     "scene": "S2B_T46TDM_20261202T045143_L2A",
+     "cloud_pct": 5.0,
+     "usable": true,
+     "image": "data/hami/2026-12-02.jpg",
+     "diff": "data/hami/2026-12-02_diff.jpg",
+     "compared_to": "2026-11-24",
+     "change_pct": 0.0,
+     "alert": false
     }
    ],
    "name": "Hami silo field",
