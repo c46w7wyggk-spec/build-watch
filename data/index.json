@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 11:47",
+ "updated": "2026-12-04 08:18",
  "sites": {
   "subi": {
    "observations": [
@@ -488,6 +488,12 @@
      "scene": "S2B_T49QFU_20261129T030118_L2A",
      "cloud_pct": 57.9,
      "usable": false
+    },
+    {
+     "date": "2026-12-04",
+     "scene": "S2C_T49QFU_20261204T030657_L2A",
+     "cloud_pct": 61.5,
+     "usable": false
     }
    ],
    "name": "Woody Island",
@@ -883,6 +889,12 @@
      "compared_to": "2026-11-08",
      "change_pct": 0.16,
      "alert": false
+    },
+    {
+     "date": "2026-12-03",
+     "scene": "S2C_48PUS_20261203_0_L2A",
+     "cloud_pct": 17.5,
+     "usable": false
     }
    ],
    "name": "Ream Naval Base",

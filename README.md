@@ -2,7 +2,7 @@
 
 Automatic change detection on free Sentinel-2 satellite imagery (10 m per pixel) for publicly reported Chinese construction sites. Runs every two days on GitHub Actions; big changes open an Issue in this repo.
 
-_Last run: 2026-12-02 11:47 UTC_
+_Last run: 2026-12-04 08:18 UTC_
 
 | Site | Latest clear image | Change vs previous | Alerts |
 |---|---|---|---|
