@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 08:18",
+ "updated": "2026-12-05 21:16",
  "sites": {
   "subi": {
    "observations": [
@@ -895,6 +895,17 @@
      "scene": "S2C_48PUS_20261203_0_L2A",
      "cloud_pct": 17.5,
      "usable": false
+    },
+    {
+     "date": "2026-12-05",
+     "scene": "S2A_48PUS_20261205_1_L2A",
+     "cloud_pct": 7.2,
+     "usable": true,
+     "image": "data/ream/2026-12-05.jpg",
+     "diff": "data/ream/2026-12-05_diff.jpg",
+     "compared_to": "2026-11-23",
+     "change_pct": 0.28,
+     "alert": false
     }
    ],
    "name": "Ream Naval Base",
