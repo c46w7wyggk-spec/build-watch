@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 21:16",
+ "updated": "2026-12-08 02:57",
  "sites": {
   "subi": {
    "observations": [
@@ -251,6 +251,12 @@
      "compared_to": "2026-11-21",
      "change_pct": 0.06,
      "alert": false
+    },
+    {
+     "date": "2026-12-06",
+     "scene": "S2B_49PFL_20261206_0_L2A",
+     "cloud_pct": 85.7,
+     "usable": false
     }
    ],
    "name": "Fiery Cross Reef",
@@ -718,6 +724,12 @@
      "compared_to": "2026-11-27",
      "change_pct": 8.6,
      "alert": true
+    },
+    {
+     "date": "2026-12-05",
+     "scene": "S2C_T38PKT_20261205T074131_L2A",
+     "cloud_pct": 22.7,
+     "usable": false
     }
    ],
    "name": "PLA Support Base Djibouti",
@@ -1303,6 +1315,12 @@
      "compared_to": "2026-11-24",
      "change_pct": 0.0,
      "alert": false
+    },
+    {
+     "date": "2026-12-07",
+     "scene": "S2C_46TDM_20261207_0_L2A",
+     "cloud_pct": 18.4,
+     "usable": false
     }
    ],
    "name": "Hami silo field",
