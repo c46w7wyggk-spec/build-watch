@@ -2,15 +2,15 @@
 
 Automatic change detection on free Sentinel-2 satellite imagery (10 m per pixel) for publicly reported Chinese construction sites. Runs every two days on GitHub Actions; big changes open an Issue in this repo.
 
-_Last run: 2026-12-10 04:07 UTC_
+_Last run: 2026-12-12 06:32 UTC_
 
 | Site | Latest clear image | Change vs previous | Alerts |
 |---|---|---|---|
-| **Subi Reef**<br>Spratly Islands | <img src="data/subi/2026-12-01.jpg" width="220"><br>2026-12-01 · [change map](data/subi/2026-12-01_diff.jpg) | 0.3% since 2026-11-06 | 0 |
+| **Subi Reef**<br>Spratly Islands | <img src="data/subi/2026-12-11.jpg" width="220"><br>2026-12-11 · [change map](data/subi/2026-12-11_diff.jpg) | 0.2% since 2026-12-01 | 0 |
 | **Fiery Cross Reef**<br>Spratly Islands | <img src="data/fiery/2026-11-23.jpg" width="220"><br>2026-11-23 · [change map](data/fiery/2026-11-23_diff.jpg) | 0.1% since 2026-11-21 | 0 |
 | **Mischief Reef**<br>Spratly Islands | <img src="data/mischief/2026-11-23.jpg" width="220"><br>2026-11-23 · [change map](data/mischief/2026-11-23_diff.jpg) | 0.1% since 2026-11-10 | 0 |
 | **Woody Island**<br>Paracel Islands | <img src="data/woody/2026-11-16.jpg" width="220"><br>2026-11-16 · [change map](data/woody/2026-11-16_diff.jpg) | 0.2% since 2026-10-27 | 0 |
-| **PLA Support Base Djibouti**<br>Horn of Africa | <img src="data/djibouti/2026-11-30.jpg" width="220"><br>2026-11-30 · [change map](data/djibouti/2026-11-30_diff.jpg) | 8.6% since 2026-11-27 | 2 |
+| **PLA Support Base Djibouti**<br>Horn of Africa | <img src="data/djibouti/2026-12-10.jpg" width="220"><br>2026-12-10 · [change map](data/djibouti/2026-12-10_diff.jpg) | 1.8% since 2026-11-30 | 2 |
 | **Ream Naval Base**<br>Cambodia | <img src="data/ream/2026-12-05.jpg" width="220"><br>2026-12-05 · [change map](data/ream/2026-12-05_diff.jpg) | 0.3% since 2026-11-23 | 0 |
 | **Jiangnan Shipyard**<br>Shanghai | <img src="data/jiangnan/2026-11-30.jpg" width="220"><br>2026-11-30 · [change map](data/jiangnan/2026-11-30_diff.jpg) | 0.3% since 2026-11-28 | 0 |
 | **Hami silo field**<br>Xinjiang | <img src="data/hami/2026-12-09.jpg" width="220"><br>2026-12-09 · [change map](data/hami/2026-12-09_diff.jpg) | 0.0% since 2026-12-02 | 0 |

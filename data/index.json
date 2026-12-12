@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 04:07",
+ "updated": "2026-12-12 06:32",
  "sites": {
   "subi": {
    "observations": [
@@ -146,6 +146,17 @@
      "compared_to": "2026-11-06",
      "change_pct": 0.34,
      "alert": false
+    },
+    {
+     "date": "2026-12-11",
+     "scene": "S2C_49PHN_20261211_0_L2A",
+     "cloud_pct": 10.2,
+     "usable": true,
+     "image": "data/subi/2026-12-11.jpg",
+     "diff": "data/subi/2026-12-11_diff.jpg",
+     "compared_to": "2026-12-01",
+     "change_pct": 0.18,
+     "alert": false
     }
    ],
    "name": "Subi Reef",
@@ -256,6 +267,12 @@
      "date": "2026-12-06",
      "scene": "S2B_49PFL_20261206_0_L2A",
      "cloud_pct": 85.7,
+     "usable": false
+    },
+    {
+     "date": "2026-12-11",
+     "scene": "S2C_T49PGL_20261211T030239_L2A",
+     "cloud_pct": 50.2,
      "usable": false
     }
    ],
@@ -748,6 +765,17 @@
      "scene": "S2A_T38PKT_20261207T074425_L2A",
      "cloud_pct": 88.8,
      "usable": false
+    },
+    {
+     "date": "2026-12-10",
+     "scene": "S2B_38PKT_20261210_0_L2A",
+     "cloud_pct": 0.2,
+     "usable": true,
+     "image": "data/djibouti/2026-12-10.jpg",
+     "diff": "data/djibouti/2026-12-10_diff.jpg",
+     "compared_to": "2026-11-30",
+     "change_pct": 1.81,
+     "alert": false
     }
    ],
    "name": "PLA Support Base Djibouti",
