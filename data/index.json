@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 06:32",
+ "updated": "2026-12-14 04:23",
  "sites": {
   "subi": {
    "observations": [
@@ -157,6 +157,17 @@
      "compared_to": "2026-12-01",
      "change_pct": 0.18,
      "alert": false
+    },
+    {
+     "date": "2026-12-13",
+     "scene": "S2A_T49PHN_20261213T030258_L2A",
+     "cloud_pct": 3.4,
+     "usable": true,
+     "image": "data/subi/2026-12-13.jpg",
+     "diff": "data/subi/2026-12-13_diff.jpg",
+     "compared_to": "2026-12-11",
+     "change_pct": 0.42,
+     "alert": false
     }
    ],
    "name": "Subi Reef",
@@ -274,6 +285,12 @@
      "scene": "S2C_T49PGL_20261211T030239_L2A",
      "cloud_pct": 50.2,
      "usable": false
+    },
+    {
+     "date": "2026-12-13",
+     "scene": "S2A_49PFL_20261213_0_L2A",
+     "cloud_pct": 28.7,
+     "usable": false
     }
    ],
    "name": "Fiery Cross Reef",
@@ -380,6 +397,17 @@
      "scene": "S2C_50PLS_20261208_0_L2A",
      "cloud_pct": 16.3,
      "usable": false
+    },
+    {
+     "date": "2026-12-13",
+     "scene": "S2B_50PLS_20261213_0_L2A",
+     "cloud_pct": 7.3,
+     "usable": true,
+     "image": "data/mischief/2026-12-13.jpg",
+     "diff": "data/mischief/2026-12-13_diff.jpg",
+     "compared_to": "2026-11-23",
+     "change_pct": 0.15,
+     "alert": false
     }
    ],
    "name": "Mischief Reef",
@@ -964,6 +992,17 @@
      "compared_to": "2026-11-23",
      "change_pct": 0.28,
      "alert": false
+    },
+    {
+     "date": "2026-12-13",
+     "scene": "S2C_T48PUS_20261213T034458_L2A",
+     "cloud_pct": 0.0,
+     "usable": true,
+     "image": "data/ream/2026-12-13.jpg",
+     "diff": "data/ream/2026-12-13_diff.jpg",
+     "compared_to": "2026-12-05",
+     "change_pct": 0.15,
+     "alert": false
     }
    ],
    "name": "Ream Naval Base",
@@ -1378,6 +1417,12 @@
      "compared_to": "2026-12-02",
      "change_pct": 0.0,
      "alert": false
+    },
+    {
+     "date": "2026-12-12",
+     "scene": "S2B_46TDM_20261212_0_L2A",
+     "cloud_pct": 39.9,
+     "usable": false
     }
    ],
    "name": "Hami silo field",
