@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 04:23",
+ "updated": "2026-12-16 06:32",
  "sites": {
   "subi": {
    "observations": [
@@ -168,6 +168,17 @@
      "compared_to": "2026-12-11",
      "change_pct": 0.42,
      "alert": false
+    },
+    {
+     "date": "2026-12-16",
+     "scene": "S2B_T49PHN_20261216T030302_L2A",
+     "cloud_pct": 10.8,
+     "usable": true,
+     "image": "data/subi/2026-12-16.jpg",
+     "diff": "data/subi/2026-12-16_diff.jpg",
+     "compared_to": "2026-12-13",
+     "change_pct": 0.17,
+     "alert": false
     }
    ],
    "name": "Subi Reef",
@@ -290,6 +301,12 @@
      "date": "2026-12-13",
      "scene": "S2A_49PFL_20261213_0_L2A",
      "cloud_pct": 28.7,
+     "usable": false
+    },
+    {
+     "date": "2026-12-16",
+     "scene": "S2B_49PFL_20261216_0_L2A",
+     "cloud_pct": 37.3,
      "usable": false
     }
    ],
@@ -556,6 +573,12 @@
      "date": "2026-12-09",
      "scene": "S2B_T49QFU_20261209T030233_L2A",
      "cloud_pct": 28.9,
+     "usable": false
+    },
+    {
+     "date": "2026-12-14",
+     "scene": "S2C_T49QFU_20261214T030733_L2A",
+     "cloud_pct": 18.4,
      "usable": false
     }
    ],
