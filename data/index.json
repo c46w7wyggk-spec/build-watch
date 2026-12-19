@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 18:24",
+ "updated": "2026-12-19 17:36",
  "sites": {
   "subi": {
    "observations": [
@@ -425,6 +425,12 @@
      "compared_to": "2026-11-23",
      "change_pct": 0.15,
      "alert": false
+    },
+    {
+     "date": "2026-12-18",
+     "scene": "S2C_50PLS_20261218_0_L2A",
+     "cloud_pct": 34.3,
+     "usable": false
     }
    ],
    "name": "Mischief Reef",
@@ -579,6 +585,12 @@
      "date": "2026-12-14",
      "scene": "S2C_T49QFU_20261214T030733_L2A",
      "cloud_pct": 18.4,
+     "usable": false
+    },
+    {
+     "date": "2026-12-19",
+     "scene": "S2B_49QFU_20261219_0_L2A",
+     "cloud_pct": 28.1,
      "usable": false
     }
    ],
@@ -832,6 +844,12 @@
      "date": "2026-12-15",
      "scene": "S2C_T38PKT_20261215T074150_L2A",
      "cloud_pct": 22.6,
+     "usable": false
+    },
+    {
+     "date": "2026-12-17",
+     "scene": "S2A_T38PKT_20261217T074616_L2A",
+     "cloud_pct": 34.0,
      "usable": false
     }
    ],
@@ -1464,6 +1482,17 @@
      "scene": "S2C_46TDM_20261217_0_L2A",
      "cloud_pct": 93.7,
      "usable": false
+    },
+    {
+     "date": "2026-12-19",
+     "scene": "S2B_46TDM_20261219_0_L2A",
+     "cloud_pct": 0.0,
+     "usable": true,
+     "image": "data/hami/2026-12-19.jpg",
+     "diff": "data/hami/2026-12-19_diff.jpg",
+     "compared_to": "2026-12-09",
+     "change_pct": 0.0,
+     "alert": false
     }
    ],
    "name": "Hami silo field",

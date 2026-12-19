@@ -2,7 +2,7 @@
 
 Automatic change detection on free Sentinel-2 satellite imagery (10 m per pixel) for publicly reported Chinese construction sites. Runs every two days on GitHub Actions; big changes open an Issue in this repo.
 
-_Last run: 2026-12-17 18:24 UTC_
+_Last run: 2026-12-19 17:36 UTC_
 
 | Site | Latest clear image | Change vs previous | Alerts |
 |---|---|---|---|
@@ -13,7 +13,7 @@ _Last run: 2026-12-17 18:24 UTC_
 | **PLA Support Base Djibouti**<br>Horn of Africa | <img src="data/djibouti/2026-12-10.jpg" width="220"><br>2026-12-10 · [change map](data/djibouti/2026-12-10_diff.jpg) | 1.8% since 2026-11-30 | 2 |
 | **Ream Naval Base**<br>Cambodia | <img src="data/ream/2026-12-13.jpg" width="220"><br>2026-12-13 · [change map](data/ream/2026-12-13_diff.jpg) | 0.1% since 2026-12-05 | 0 |
 | **Jiangnan Shipyard**<br>Shanghai | <img src="data/jiangnan/2026-11-30.jpg" width="220"><br>2026-11-30 · [change map](data/jiangnan/2026-11-30_diff.jpg) | 0.3% since 2026-11-28 | 0 |
-| **Hami silo field**<br>Xinjiang | <img src="data/hami/2026-12-09.jpg" width="220"><br>2026-12-09 · [change map](data/hami/2026-12-09_diff.jpg) | 0.0% since 2026-12-02 | 0 |
+| **Hami silo field**<br>Xinjiang | <img src="data/hami/2026-12-19.jpg" width="220"><br>2026-12-19 · [change map](data/hami/2026-12-19_diff.jpg) | 0.0% since 2026-12-09 | 0 |
 
 Imagery: Copernicus Sentinel-2 via Element 84 Earth Search. Change % is the share of the usable area whose colour changed noticeably; clouds, haze and boats can cause false alarms, so check each alert by eye.
 
