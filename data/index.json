@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 21:39",
+ "updated": "2026-12-23 19:35",
  "sites": {
   "subi": {
    "observations": [
@@ -449,6 +449,17 @@
      "scene": "S2A_T50PLS_20261220T025242_L2A",
      "cloud_pct": 89.6,
      "usable": false
+    },
+    {
+     "date": "2026-12-23",
+     "scene": "S2B_T50PLR_20261223T025135_L2A",
+     "cloud_pct": 8.7,
+     "usable": true,
+     "image": "data/mischief/2026-12-23.jpg",
+     "diff": "data/mischief/2026-12-23_diff.jpg",
+     "compared_to": "2026-12-13",
+     "change_pct": 0.11,
+     "alert": false
     }
    ],
    "name": "Mischief Reef",
@@ -1527,6 +1538,17 @@
      "diff": "data/hami/2026-12-19_diff.jpg",
      "compared_to": "2026-12-09",
      "change_pct": 0.0,
+     "alert": false
+    },
+    {
+     "date": "2026-12-22",
+     "scene": "S2B_46TDM_20261222_0_L2A",
+     "cloud_pct": 0.4,
+     "usable": true,
+     "image": "data/hami/2026-12-22.jpg",
+     "diff": "data/hami/2026-12-22_diff.jpg",
+     "compared_to": "2026-12-19",
+     "change_pct": 0.75,
      "alert": false
     }
    ],
