@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 18:28",
+ "updated": "2026-12-29 20:46",
  "sites": {
   "subi": {
    "observations": [
@@ -472,6 +472,17 @@
      "compared_to": "2026-12-13",
      "change_pct": 0.11,
      "alert": false
+    },
+    {
+     "date": "2026-12-28",
+     "scene": "S2C_50PLS_20261228_0_L2A",
+     "cloud_pct": 8.2,
+     "usable": true,
+     "image": "data/mischief/2026-12-28.jpg",
+     "diff": "data/mischief/2026-12-28_diff.jpg",
+     "compared_to": "2026-12-23",
+     "change_pct": 0.12,
+     "alert": false
     }
    ],
    "name": "Mischief Reef",
@@ -638,6 +649,12 @@
      "date": "2026-12-24",
      "scene": "S2C_T49QFU_20261224T030742_L2A",
      "cloud_pct": 44.1,
+     "usable": false
+    },
+    {
+     "date": "2026-12-29",
+     "scene": "S2B_49QFU_20261229_0_L2A",
+     "cloud_pct": 25.8,
      "usable": false
     }
    ],
@@ -910,6 +927,12 @@
      "scene": "S2C_38PKT_20261225_0_L2A",
      "cloud_pct": 27.8,
      "usable": false
+    },
+    {
+     "date": "2026-12-27",
+     "scene": "S2A_38PKT_20261227_0_L2A",
+     "cloud_pct": 60.9,
+     "usable": false
     }
    ],
    "name": "PLA Support Base Djibouti",
@@ -1115,6 +1138,17 @@
      "scene": "S2A_T48PUS_20261225T034347_L2A",
      "cloud_pct": 41.1,
      "usable": false
+    },
+    {
+     "date": "2026-12-28",
+     "scene": "S2B_48PUS_20261228_0_L2A",
+     "cloud_pct": 5.7,
+     "usable": true,
+     "image": "data/ream/2026-12-28.jpg",
+     "diff": "data/ream/2026-12-28_diff.jpg",
+     "compared_to": "2026-12-13",
+     "change_pct": 0.23,
+     "alert": false
     }
    ],
    "name": "Ream Naval Base",
@@ -1325,6 +1359,17 @@
      "diff": "data/jiangnan/2026-12-27_diff.jpg",
      "compared_to": "2026-12-20",
      "change_pct": 0.57,
+     "alert": false
+    },
+    {
+     "date": "2026-12-28",
+     "scene": "S2C_51RUQ_20261228_0_L2A",
+     "cloud_pct": 8.4,
+     "usable": true,
+     "image": "data/jiangnan/2026-12-28.jpg",
+     "diff": "data/jiangnan/2026-12-28_diff.jpg",
+     "compared_to": "2026-12-27",
+     "change_pct": 0.08,
      "alert": false
     }
    ],
