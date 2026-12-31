@@ -2,12 +2,12 @@
 
 Automatic change detection on free Sentinel-2 satellite imagery (10 m per pixel) for publicly reported Chinese construction sites. Runs every two days on GitHub Actions; big changes open an Issue in this repo.
 
-_Last run: 2026-12-29 20:46 UTC_
+_Last run: 2026-12-31 20:30 UTC_
 
 | Site | Latest clear image | Change vs previous | Alerts |
 |---|---|---|---|
-| **Subi Reef**<br>Spratly Islands | <img src="data/subi/2026-12-16.jpg" width="220"><br>2026-12-16 · [change map](data/subi/2026-12-16_diff.jpg) | 0.2% since 2026-12-13 | 0 |
-| **Fiery Cross Reef**<br>Spratly Islands | <img src="data/fiery/2026-11-23.jpg" width="220"><br>2026-11-23 · [change map](data/fiery/2026-11-23_diff.jpg) | 0.1% since 2026-11-21 | 0 |
+| **Subi Reef**<br>Spratly Islands | <img src="data/subi/2026-12-31.jpg" width="220"><br>2026-12-31 · [change map](data/subi/2026-12-31_diff.jpg) | 0.5% since 2026-12-16 | 0 |
+| **Fiery Cross Reef**<br>Spratly Islands | <img src="data/fiery/2026-12-31.jpg" width="220"><br>2026-12-31 · [change map](data/fiery/2026-12-31_diff.jpg) | 0.0% since 2026-11-23 | 0 |
 | **Mischief Reef**<br>Spratly Islands | <img src="data/mischief/2026-12-28.jpg" width="220"><br>2026-12-28 · [change map](data/mischief/2026-12-28_diff.jpg) | 0.1% since 2026-12-23 | 0 |
 | **Woody Island**<br>Paracel Islands | <img src="data/woody/2026-11-16.jpg" width="220"><br>2026-11-16 · [change map](data/woody/2026-11-16_diff.jpg) | 0.2% since 2026-10-27 | 0 |
 | **PLA Support Base Djibouti**<br>Horn of Africa | <img src="data/djibouti/2026-12-10.jpg" width="220"><br>2026-12-10 · [change map](data/djibouti/2026-12-10_diff.jpg) | 1.8% since 2026-11-30 | 2 |

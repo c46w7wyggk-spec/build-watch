@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 20:46",
+ "updated": "2026-12-31 20:30",
  "sites": {
   "subi": {
    "observations": [
@@ -191,6 +191,17 @@
      "scene": "S2B_T49PHN_20261226T030311_L2A",
      "cloud_pct": 71.7,
      "usable": false
+    },
+    {
+     "date": "2026-12-31",
+     "scene": "S2C_49PHN_20261231_0_L2A",
+     "cloud_pct": 3.3,
+     "usable": true,
+     "image": "data/subi/2026-12-31.jpg",
+     "diff": "data/subi/2026-12-31_diff.jpg",
+     "compared_to": "2026-12-16",
+     "change_pct": 0.45,
+     "alert": false
     }
    ],
    "name": "Subi Reef",
@@ -332,6 +343,17 @@
      "scene": "S2B_49PGL_20261226_0_L2A",
      "cloud_pct": 99.2,
      "usable": false
+    },
+    {
+     "date": "2026-12-31",
+     "scene": "S2C_T49PFL_20261231T030242_L2A",
+     "cloud_pct": 2.4,
+     "usable": true,
+     "image": "data/fiery/2026-12-31.jpg",
+     "diff": "data/fiery/2026-12-31_diff.jpg",
+     "compared_to": "2026-11-23",
+     "change_pct": 0.0,
+     "alert": false
     }
    ],
    "name": "Fiery Cross Reef",
